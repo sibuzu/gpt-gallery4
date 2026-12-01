@@ -742,17 +742,3 @@
 18. エレシュキガル
 19. イシュタル
 20. カーマ
-
-## **五、主題系列**
-
-### **墮天使**
-
-1. Rapunzel（樂佩公主）
-2. Snow White（白雪公主）
-3. Cinderella（仙杜瑞拉）
-4. Belle（貝兒）
-5. Ariel（愛麗兒）
-6. Aurora（奧蘿拉）
-7. Jasmine（茉莉公主）
-8. Pocahontas（寶嘉康蒂）
-9. Mulan（花木蘭）
