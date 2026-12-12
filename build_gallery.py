@@ -10,6 +10,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from latest_cover import update_latest
+
 ROOT = Path(__file__).resolve().parent
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 ASSETS = ("favicon.ico", "favicon.svg", "styles/gallery.css", "scripts/gallery-data.js", "scripts/gallery.js")
@@ -40,6 +42,7 @@ def build() -> dict:
             "height": height,
         }
         items.append(item)
+    update_latest(ROOT, items)
     data = "window.__GALLERY_IMAGES__ = " + json.dumps(items, ensure_ascii=False, indent=2) + ";\n"
     write_if_changed(ROOT / "scripts/gallery-data.js", data)
     html = (ROOT / "index.html").read_text(encoding="utf-8")
